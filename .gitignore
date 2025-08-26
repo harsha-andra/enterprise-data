@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+airflow_dags/raw/*
+airflow_dags/curated/*
+!airflow_dags/raw/.gitkeep
+!airflow_dags/curated/.gitkeep
